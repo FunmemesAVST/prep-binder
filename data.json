@@ -828,6 +828,109 @@
    "title": "Week 5 plan (Dec 7 to 13)",
    "date": "2026-12-07",
    "pdf": "pdfs/Interview_Prep_Week5_Dec7-13.pdf"
+  },
+  {
+   "track": "DSA",
+   "day": 16,
+   "title": "Redo: Majority Element (>n/2) + Best Time to Buy and Sell Stock",
+   "when": "Week 6, Mon Dec 14",
+   "date": "2026-12-14",
+   "points": [
+    "Redo: Majority Element (>n/2)",
+    "Redo: Best Time to Buy and Sell Stock",
+    "Look-back: Factory Method · Kafka Day 8 · SQL Day 8"
+   ],
+   "links": [
+    {
+     "label": "Striver: Majority Element I | Moore’s Voting Algorithm",
+     "url": "https://youtu.be/nP_ns3uSh80"
+    },
+    {
+     "label": "Striver: Best Time to Buy and Sell Stock",
+     "url": "https://youtu.be/excAOvwF_Wk"
+    }
+   ]
+  },
+  {
+   "track": "DSA",
+   "day": 17,
+   "title": "Redo: Kadane's Algorithm (find and print) + Leaders in an Array",
+   "when": "Week 6, Tue Dec 15",
+   "date": "2026-12-15",
+   "points": [
+    "Redo: Kadane's Algorithm (find and print)",
+    "Redo: Leaders in an Array",
+    "Look-back: Abstract Factory · Kafka Day 9 · SQL Day 9"
+   ],
+   "links": [
+    {
+     "label": "Striver: Kadane’s Algorithm | Finding and Printing",
+     "url": "https://youtu.be/AHZpyENo7k4"
+    },
+    {
+     "label": "Striver: Leaders in an Array",
+     "url": "https://youtu.be/cHrH9CQ8pmY"
+    }
+   ]
+  },
+  {
+   "track": "DSA",
+   "day": 18,
+   "title": "Redo: Rearrange Array Elements by Sign",
+   "when": "Week 6, Wed Dec 16",
+   "date": "2026-12-16",
+   "points": [
+    "Redo: Rearrange Array Elements by Sign",
+    "Look-back: Builder · Kafka Day 10 · SQL Day 10"
+   ],
+   "links": [
+    {
+     "label": "Striver: Rearrange Array Elements by Sign",
+     "url": "https://youtu.be/h4aBagy4Uok"
+    }
+   ]
+  },
+  {
+   "track": "DSA",
+   "day": 19,
+   "title": "Redo: Next Permutation",
+   "when": "Week 6, Thu Dec 17",
+   "date": "2026-12-17",
+   "points": [
+    "Redo: Next Permutation",
+    "Look-back: Prototype · Kafka Day 11 · SQL Day 11"
+   ],
+   "links": [
+    {
+     "label": "Striver: Next Permutation",
+     "url": "https://youtu.be/JDOXKqF60RQ"
+    }
+   ]
+  },
+  {
+   "track": "DSA",
+   "day": 20,
+   "title": "Redo: Longest Consecutive Sequence",
+   "when": "Week 6, Fri Dec 18",
+   "date": "2026-12-18",
+   "points": [
+    "Redo: Longest Consecutive Sequence",
+    "Look-back: Adapter · Kafka Day 12 · SQL Day 12",
+    "Only if time allows: redo any array problem you couldn't write without help (20 min)"
+   ],
+   "links": [
+    {
+     "label": "Striver: Longest Consecutive Sequence",
+     "url": "https://youtu.be/oO5uLE7EUlM"
+    }
+   ]
+  },
+  {
+   "track": "Schedule",
+   "day": 6,
+   "title": "Week 6 plan (Dec 14 to 18)",
+   "date": "2026-12-14",
+   "pdf": "pdfs/Interview_Prep_Week6_Dec14-18.pdf"
   }
  ]
 }

@@ -82,3 +82,11 @@ Paste this whole file into a new chat (or say "read HANDOFF.md from my repo") so
 - **Dec 11:** Thursday's Day 14 topics (Facade, Kafka 14, SQL 14, DSA Merge Two Sorted Arrays) were done on Fri Dec 11; Friday's Day 15 topics moved to Mon Dec 14 (start Week 6 with them).
 - **LLD notes use the story format** (`tools/story.py` helpers; see `lld13.py`, `lld14.py`): problem → failing attempts → pattern, THINK FIRST prompts, Java and Python side by side, exercise with solution, cheat card.
 - **Dec 12:** Day 15 topics (Proxy, Kafka 15, SQL 15, DSA Repeating and Missing) were done on Sat Dec 12, so Week 6 starts Mon Dec 14 with Day 16 topics.
+
+## Week 6 (Dec 14–18) changes, set by Shreyash on Dec 14
+- **DSA: redo the whole array section in order**, because many array problems were left unfinished. No new DSA problems until the redo is done. Per day: **2 problems if both Striver videos are short (together about 30 min or less), otherwise 1.**
+  - Week 6: Mon Majority + Stock · Tue Kadane (find and print) + Leaders · Wed Rearrange by Sign · Thu Next Permutation · Fri Longest Consecutive.
+  - **Next (Week 7 onward):** Set Matrix Zeroes · Rotate Matrix + Spiral · Count Subarray Sum K · Pascal's · Majority II · 3 Sum · 4 Sum · Largest 0-Sum Subarray · XOR K · Merge Intervals · Merge Two Sorted Arrays · Repeating and Missing. Then new: Count Inversions, Reverse Pairs, Max Product Subarray. DSA scope still ends at Linked List.
+- **Recall: no DSA for now.** Only the 10-min look-back (LLD · Kafka · SQL, in order). Week 6 covered Factory Method·K8·S8 through Adapter·K12·S12; next: Decorator·K13·S13, Facade·K14·S14, Proxy·K15·S15, then Composite·K16·S16 …
+- **No Saturday/Sunday sessions** (no API weekend topics, no networking). Plans are Mon–Fri only.
+- Week 6 topics: LLD Composite, Bridge, Strategy, Observer, Command · Kafka 16 retries/DLQ, 17 idempotent consumers, 18 performance, 19 outbox/CDC, 20 system design + mock · SQL 16 indexes, 17 EXPLAIN, 18 transactions/isolation, 19 locks/deadlocks, 20 mixed practice. Plan PDF: `tools/week6.py`.
