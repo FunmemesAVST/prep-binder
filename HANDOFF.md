@@ -90,3 +90,4 @@ Paste this whole file into a new chat (or say "read HANDOFF.md from my repo") so
 - **Recall: no DSA for now.** Only the 10-min look-back (LLD · Kafka · SQL, in order). Week 6 covered Factory Method·K8·S8 through Adapter·K12·S12; next: Decorator·K13·S13, Facade·K14·S14, Proxy·K15·S15, then Composite·K16·S16 …
 - **No Saturday/Sunday sessions** (no API weekend topics, no networking). Plans are Mon–Fri only.
 - Week 6 topics: LLD Composite, Bridge, Strategy, Observer, Command · Kafka 16 retries/DLQ, 17 idempotent consumers, 18 performance, 19 outbox/CDC, 20 system design + mock · SQL 16 indexes, 17 EXPLAIN, 18 transactions/isolation, 19 locks/deadlocks, 20 mixed practice. Plan PDF: `tools/week6.py`.
+- **Dec 14:** Day 16 notes done: LLD Composite (`tools/lld16.py`, story format), Kafka 16 retries/DLQ (`tools/kd16.py`, Python + Java in every code section), SQL 16 indexes (`tools/sql16.py`).

@@ -929,6 +929,39 @@
    "title": "Week 6 plan (Dec 14 to 18)",
    "date": "2026-12-14",
    "pdf": "pdfs/Interview_Prep_Week6_Dec14-18.pdf"
+  },
+  {
+   "track": "LLD",
+   "day": 16,
+   "title": "Composite pattern",
+   "when": "Week 6, Mon Dec 14",
+   "date": "2026-12-14",
+   "points": [
+    "Treat a single item and a group the same way (trees)",
+    "Practice: a file system where folders and files both have size()"
+   ],
+   "links": [],
+   "pdf": "pdfs/LLD_Day16_Composite_Pattern.pdf"
+  },
+  {
+   "track": "Kafka",
+   "day": 16,
+   "title": "Retries, dead-letter topics and poison messages",
+   "date": "2026-12-14",
+   "points": [],
+   "links": [],
+   "pdf": "pdfs/Kafka_Day16_Retries_DLQ_Poison_Messages.pdf"
+  },
+  {
+   "track": "SQL",
+   "day": 16,
+   "title": "Indexes in depth",
+   "date": "2026-12-14",
+   "points": [
+    "Practice: pick indexes for the orders table (in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/SQL_Day16_Indexes_in_Depth.pdf"
   }
  ]
 }
