@@ -91,3 +91,5 @@ Paste this whole file into a new chat (or say "read HANDOFF.md from my repo") so
 - **No Saturday/Sunday sessions** (no API weekend topics, no networking). Plans are Mon–Fri only.
 - Week 6 topics: LLD Composite, Bridge, Strategy, Observer, Command · Kafka 16 retries/DLQ, 17 idempotent consumers, 18 performance, 19 outbox/CDC, 20 system design + mock · SQL 16 indexes, 17 EXPLAIN, 18 transactions/isolation, 19 locks/deadlocks, 20 mixed practice. Plan PDF: `tools/week6.py`.
 - **Dec 14:** Day 16 notes done: LLD Composite (`tools/lld16.py`, story format), Kafka 16 retries/DLQ (`tools/kd16.py`, Python + Java in every code section), SQL 16 indexes (`tools/sql16.py`).
+- **Dec 15:** Day 17 notes done: LLD Bridge (`tools/lld17.py`), Kafka 17 idempotent consumers (`tools/kd17.py`), SQL 17 EXPLAIN (`tools/sql17.py`).
+- **Writing rule (Shreyash, Dec 15): keep the language simple** in all notes: short sentences, everyday words, explain each term the first time it appears. Day 17 notes follow this.

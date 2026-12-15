@@ -962,6 +962,39 @@
    ],
    "links": [],
    "pdf": "pdfs/SQL_Day16_Indexes_in_Depth.pdf"
+  },
+  {
+   "track": "LLD",
+   "day": 17,
+   "title": "Bridge pattern",
+   "when": "Week 6, Tue Dec 15",
+   "date": "2026-12-15",
+   "points": [
+    "Notification (what to say) × Channel (how to send it)",
+    "Practice: remotes and devices (in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/LLD_Day17_Bridge_Pattern.pdf"
+  },
+  {
+   "track": "Kafka",
+   "day": 17,
+   "title": "Idempotent consumers",
+   "date": "2026-12-15",
+   "points": [],
+   "links": [],
+   "pdf": "pdfs/Kafka_Day17_Idempotent_Consumers.pdf"
+  },
+  {
+   "track": "SQL",
+   "day": 17,
+   "title": "EXPLAIN and query tuning",
+   "date": "2026-12-15",
+   "points": [
+    "Practice: what's wrong with this plan? (in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/SQL_Day17_EXPLAIN_and_Query_Tuning.pdf"
   }
  ]
 }
