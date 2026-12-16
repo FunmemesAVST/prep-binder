@@ -995,6 +995,39 @@
    ],
    "links": [],
    "pdf": "pdfs/SQL_Day17_EXPLAIN_and_Query_Tuning.pdf"
+  },
+  {
+   "track": "LLD",
+   "day": 18,
+   "title": "Strategy pattern",
+   "when": "Week 6, Wed Dec 16",
+   "date": "2026-12-16",
+   "points": [
+    "Discounts at checkout: each offer is its own strategy",
+    "Practice: shipping cost options (in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/LLD_Day18_Strategy_Pattern.pdf"
+  },
+  {
+   "track": "Kafka",
+   "day": 18,
+   "title": "Performance",
+   "date": "2026-12-16",
+   "points": [],
+   "links": [],
+   "pdf": "pdfs/Kafka_Day18_Performance.pdf"
+  },
+  {
+   "track": "SQL",
+   "day": 18,
+   "title": "Transactions and isolation levels",
+   "date": "2026-12-16",
+   "points": [
+    "Practice: the double booking (in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/SQL_Day18_Transactions_and_Isolation_Levels.pdf"
   }
  ]
 }

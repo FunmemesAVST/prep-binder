@@ -93,3 +93,4 @@ Paste this whole file into a new chat (or say "read HANDOFF.md from my repo") so
 - **Dec 14:** Day 16 notes done: LLD Composite (`tools/lld16.py`, story format), Kafka 16 retries/DLQ (`tools/kd16.py`, Python + Java in every code section), SQL 16 indexes (`tools/sql16.py`).
 - **Dec 15:** Day 17 notes done: LLD Bridge (`tools/lld17.py`), Kafka 17 idempotent consumers (`tools/kd17.py`), SQL 17 EXPLAIN (`tools/sql17.py`).
 - **Writing rule (Shreyash, Dec 15): keep the language simple** in all notes: short sentences, everyday words, explain each term the first time it appears. Day 17 notes follow this.
+- **Dec 16:** Day 18 notes done: LLD Strategy (`tools/lld18.py`), Kafka 18 performance (`tools/kd18.py`), SQL 18 transactions and isolation (`tools/sql18.py`). Simple language.
