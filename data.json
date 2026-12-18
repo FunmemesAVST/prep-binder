@@ -891,8 +891,8 @@
    "track": "DSA",
    "day": 19,
    "title": "A2Z Arrays Easy: Find the Missing Number + Maximum Consecutive Ones",
-   "when": "Week 6, Thu Dec 17",
-   "date": "2026-12-17",
+   "when": "Week 6, Fri Dec 18 (moved from Thu)",
+   "date": "2026-12-18",
    "points": [
     "Find the Missing Number",
     "Maximum Consecutive Ones",
@@ -909,8 +909,8 @@
    "track": "DSA",
    "day": 20,
    "title": "A2Z Arrays Easy: Find the Number that Appears Once",
-   "when": "Week 6, Fri Dec 18",
-   "date": "2026-12-18",
+   "when": "Mon Dec 21 (moved from Fri)",
+   "date": "2026-12-21",
    "points": [
     "Find the Number that Appears Once",
     "Look-back: Adapter · Kafka Day 12 · SQL Day 12",
@@ -1028,6 +1028,39 @@
    ],
    "links": [],
    "pdf": "pdfs/SQL_Day18_Transactions_and_Isolation_Levels.pdf"
+  },
+  {
+   "track": "LLD",
+   "day": 19,
+   "title": "Observer pattern",
+   "when": "Fri Dec 18 (moved from Thu)",
+   "date": "2026-12-18",
+   "points": [
+    "Order status changes notify email, SMS, analytics",
+    "Practice: back-in-stock alerts (in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/LLD_Day19_Observer_Pattern.pdf"
+  },
+  {
+   "track": "Kafka",
+   "day": 19,
+   "title": "Outbox pattern and CDC",
+   "date": "2026-12-18",
+   "points": [],
+   "links": [],
+   "pdf": "pdfs/Kafka_Day19_Outbox_and_CDC.pdf"
+  },
+  {
+   "track": "SQL",
+   "day": 19,
+   "title": "Locks and deadlocks",
+   "date": "2026-12-18",
+   "points": [
+    "Practice: the stuck refund job (in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/SQL_Day19_Locks_and_Deadlocks.pdf"
   }
  ]
 }
