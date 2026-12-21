@@ -913,7 +913,7 @@
    "date": "2026-12-21",
    "points": [
     "Find the Number that Appears Once",
-    "Look-back: SRP · Kafka Day 12 · SQL Day 12",
+    "Look-back: OOP: classes, objects, constructors, encapsulation · Kafka Day 12 · SQL Day 12",
     "Only if time allows: redo any array problem you couldn't write without help (20 min)"
    ],
    "links": [
@@ -1071,7 +1071,7 @@
    "points": [
     "Longest Subarray with Sum K (positives)",
     "Longest Subarray with Sum K (positives and negatives)",
-    "Look-back: OCP · Kafka Day 13 · SQL Day 13"
+    "Look-back: OOP: inheritance · Kafka Day 13 · SQL Day 13"
    ],
    "links": [
     {
@@ -1088,7 +1088,7 @@
    "date": "2026-12-23",
    "points": [
     "Two Sum",
-    "Look-back: LSP · Kafka Day 14 · SQL Day 14"
+    "Look-back: OOP: polymorphism · Kafka Day 14 · SQL Day 14"
    ],
    "links": [
     {
@@ -1105,7 +1105,7 @@
    "date": "2026-12-24",
    "points": [
     "Sort an Array of 0s, 1s and 2s",
-    "Look-back: ISP · Kafka Day 15 · SQL Day 15"
+    "Look-back: OOP: abstraction, abstract class vs interface · Kafka Day 15 · SQL Day 15"
    ],
    "links": [
     {
@@ -1122,7 +1122,7 @@
    "date": "2026-12-25",
    "points": [
     "Majority Element (more than n/2 times)",
-    "Look-back: DIP · Kafka Day 16 · SQL Day 16"
+    "Look-back: OOP: composition vs inheritance, UML relationships · Kafka Day 16 · SQL Day 16"
    ],
    "links": [
     {
