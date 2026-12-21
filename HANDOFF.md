@@ -95,3 +95,12 @@ Paste this whole file into a new chat (or say "read HANDOFF.md from my repo") so
 - **Writing rule (Shreyash, Dec 15): keep the language simple** in all notes: short sentences, everyday words, explain each term the first time it appears. Day 17 notes follow this.
 - **Dec 16:** Day 18 notes done: LLD Strategy (`tools/lld18.py`), Kafka 18 performance (`tools/kd18.py`), SQL 18 transactions and isolation (`tools/sql18.py`). Simple language.
 - **Dec 18:** Thursday's (Dec 17) tasks were done on Fri Dec 18, so everything shifts one day. Day 19 notes done today: LLD Observer (`tools/lld19.py`), Kafka 19 outbox/CDC (`tools/kd19.py`), SQL 19 locks/deadlocks (`tools/sql19.py`). Day 20 (Command, Kafka 20 system design + mock, SQL 20 mixed practice, DSA Number Appearing Once) moves to **Mon Dec 21**; KAFKA_END set to 2026-12-21. Language internals then start Tue Dec 22.
+
+## Week 7 (Dec 21–25), set Dec 21
+- Week 7 starts with **Day 20** on Mon Dec 21 (Command · Kafka 20 · SQL 20 · DSA Number Appearing Once). Kafka ends Monday.
+- **From Tue Dec 22 the Kafka 30-min slot = language internals**, one topic a day per person. Week 7: Shreyash (Python) CPython memory/refcount/GC · mutable vs immutable, shallow vs deep copy · GIL · threads vs multiprocessing vs asyncio. Akanksha (Java) JVM memory · GC · String pool and immutability · equals/hashCode. Week 8 continues the lists in section 4.
+- LLD Week 7: Command, State, Template Method, Chain of Responsibility, Iterator. SQL 21 Normalization · 22 Optimistic vs pessimistic locking · 23 Hard patterns I (LC 177, 185) · 24 SQL vs NoSQL, partitioning/sharding.
+- DSA Week 7 (one a day now that Medium starts): Tue Longest Subarray Sum K (both versions) · Wed Two Sum · Thu Sort 0/1/2 · Fri Majority Element. Next: Kadane + print, Stock, Rearrange by Sign ...
+- Look-back Week 7: Adapter·K12·S12 (Mon), Decorator·K13·S13, Facade·K14·S14, Proxy·K15·S15, Composite·K16·S16. Next: Bridge·K17·S17 ...
+- Backlog: Akanksha has Day 19 left (Observer, Kafka 19, SQL 19, DSA Missing Number + Max Consecutive Ones); Shreyash did Day 19 LLD, DSA and Kafka. Fri Dec 25 is a holiday/buffer day.
+- Plan PDF: `tools/week7.py` → `pdfs/Interview_Prep_Week7_Dec21-25.pdf`.

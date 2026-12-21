@@ -1061,6 +1061,82 @@
    ],
    "links": [],
    "pdf": "pdfs/SQL_Day19_Locks_and_Deadlocks.pdf"
+  },
+  {
+   "track": "DSA",
+   "day": 21,
+   "title": "A2Z Arrays Easy: Longest Subarray with Sum K (positives, and positives + negatives)",
+   "when": "Week 7, Tue Dec 22",
+   "date": "2026-12-22",
+   "points": [
+    "Longest Subarray with Sum K (positives)",
+    "Longest Subarray with Sum K (positives and negatives)",
+    "Look-back: Decorator · Kafka Day 13 · SQL Day 13"
+   ],
+   "links": [
+    {
+     "label": "Striver: Longest Subarray with Sum K",
+     "url": "https://www.youtube.com/results?search_query=take+U+forward+striver+longest+subarray+with+sum+k"
+    }
+   ]
+  },
+  {
+   "track": "DSA",
+   "day": 22,
+   "title": "A2Z Arrays Medium: Two Sum",
+   "when": "Week 7, Wed Dec 23",
+   "date": "2026-12-23",
+   "points": [
+    "Two Sum",
+    "Look-back: Facade · Kafka Day 14 · SQL Day 14"
+   ],
+   "links": [
+    {
+     "label": "Striver: Two Sum",
+     "url": "https://www.youtube.com/results?search_query=take+U+forward+striver+two+sum"
+    }
+   ]
+  },
+  {
+   "track": "DSA",
+   "day": 23,
+   "title": "A2Z Arrays Medium: Sort an Array of 0s, 1s and 2s",
+   "when": "Week 7, Thu Dec 24",
+   "date": "2026-12-24",
+   "points": [
+    "Sort an Array of 0s, 1s and 2s",
+    "Look-back: Proxy · Kafka Day 15 · SQL Day 15"
+   ],
+   "links": [
+    {
+     "label": "Striver: Sort 0s 1s 2s",
+     "url": "https://www.youtube.com/results?search_query=take+U+forward+striver+sort+0s+1s+2s"
+    }
+   ]
+  },
+  {
+   "track": "DSA",
+   "day": 24,
+   "title": "A2Z Arrays Medium: Majority Element (n/2)",
+   "when": "Week 7, Fri Dec 25",
+   "date": "2026-12-25",
+   "points": [
+    "Majority Element (more than n/2 times)",
+    "Look-back: Composite · Kafka Day 16 · SQL Day 16"
+   ],
+   "links": [
+    {
+     "label": "Striver: Majority Element",
+     "url": "https://www.youtube.com/results?search_query=take+U+forward+striver+majority+element"
+    }
+   ]
+  },
+  {
+   "track": "Schedule",
+   "day": 7,
+   "title": "Week 7 plan (Dec 21 to 25)",
+   "date": "2026-12-21",
+   "pdf": "pdfs/Interview_Prep_Week7_Dec21-25.pdf"
   }
  ]
 }
