@@ -1137,6 +1137,41 @@
    "title": "Week 7 plan (Dec 21 to 25)",
    "date": "2026-12-21",
    "pdf": "pdfs/Interview_Prep_Week7_Dec21-25.pdf"
+  },
+  {
+   "track": "LLD",
+   "day": 20,
+   "title": "Command pattern",
+   "when": "Week 7, Mon Dec 21",
+   "date": "2026-12-21",
+   "points": [
+    "Each action is an object with execute() and undo(): undo/redo with two stacks",
+    "Practice: a smart-home remote with undo and a Movie mode macro (in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/LLD_Day20_Command_Pattern.pdf"
+  },
+  {
+   "track": "Kafka",
+   "day": 20,
+   "title": "Kafka in system design + mock interview",
+   "date": "2026-12-21",
+   "points": [
+    "Last Kafka day: an order system end to end, failures, sagas, 10-question mock"
+   ],
+   "links": [],
+   "pdf": "pdfs/Kafka_Day20_System_Design_and_Mock.pdf"
+  },
+  {
+   "track": "SQL",
+   "day": 20,
+   "title": "Mixed interview practice",
+   "date": "2026-12-21",
+   "points": [
+    "Practice: LeetCode 184 · 197 · 1907 (hints in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/SQL_Day20_Mixed_Interview_Practice.pdf"
   }
  ]
 }
