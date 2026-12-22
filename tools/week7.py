@@ -12,29 +12,25 @@ days = [
  ("LLD", "<b>Command.</b> Wrapping a request as an object so you can queue it, log it or undo it.<br/>Practice: an undo/redo stack for a text editor.<br/>"+q("How would you build undo using the Command pattern?")),
  ("Kafka", "<b>Day 20: Kafka in system design + mock interview.</b> Where Kafka fits in an order system end to end, then 10 interview questions covering Days 1–19.<br/>"+q("Design order processing with Kafka. Walk me through what happens when things fail.")),
  ("SQL", "<b>Day 20: Mixed interview practice.</b> 3 problems mixing joins, window functions and CTEs.<br/>Practice: 184 Department Highest Salary · 197 Rising Temperature · 1907 Count Salary Categories.")]),
-("Day 2", "Tue, Dec 22", "Wallet project starts", [
- ("Recall", rc("OOP: inheritance","Day 13: retention, compaction, KRaft","Day 13: CTEs")),
+("Day 2", "Tue, Dec 22", "", [
+ ("Recall", rc("OOP: inheritance","Day 5: messages in depth (serialization, schemas, keys)","Day 4: INNER JOIN vs LEFT JOIN")),
  ("DSA", "<b>A2Z Arrays, Easy:</b> Longest Subarray with Sum K (positives, then positives and negatives). One video covers both versions."),
  ("LLD", "<b>State.</b> An object changes its behaviour when its state changes, without big if-else blocks.<br/>Practice: an order that moves Created → Paid → Shipped → Delivered.<br/>"+q("State vs Strategy: they look the same in code. What is the difference?")),
- ("Wallet project", "<b>Digital Wallet Platform:</b> continue together on the Wallet service (design doc first, then code). Shreyash in Python, Akanksha in Java. Note what you finished in the WhatsApp group."),
  ("SQL", "<b>Day 21: Normalization (1NF to BCNF).</b> Splitting tables to remove repeated data, and when to denormalize on purpose.<br/>"+q("When would you denormalize a table?"))]),
 ("Day 3", "Wed, Dec 23", "", [
- ("Recall", rc("OOP: polymorphism (overloading vs overriding)","Day 14: Kafka in Docker + CLI","Day 14: recursive CTEs")),
+ ("Recall", rc("OOP: polymorphism (overloading vs overriding)","Day 6: brokers, clusters, how a message flows","Day 5: SELF JOIN")),
  ("DSA", "<b>A2Z Arrays, Medium:</b> Two Sum"),
  ("LLD", "<b>Template Method.</b> A base class fixes the steps of a process; subclasses fill in some steps.<br/>Practice: a report generator (load data → format → export) for PDF and CSV.<br/>"+q("Template Method vs Strategy: inheritance vs composition. Which do you prefer?")),
- ("Wallet project", "<b>Digital Wallet Platform:</b> continue together on the Wallet service (design doc first, then code). Shreyash in Python, Akanksha in Java. Note what you finished in the WhatsApp group."),
  ("SQL", "<b>Day 22: Optimistic vs pessimistic locking.</b> Version columns vs SELECT ... FOR UPDATE, and which to use when.<br/>"+q("Two users edit the same record at the same time. How do you stop one from overwriting the other?"))]),
 ("Day 4", "Thu, Dec 24", "", [
- ("Recall", rc("OOP: abstraction, abstract classes vs interfaces","Day 15: producer and consumer code","Day 15: date and string functions")),
+ ("Recall", rc("OOP: abstraction, abstract classes vs interfaces","Day 7: partitions (parallelism, ordering, count)","Day 6: CROSS JOIN and anti-join")),
  ("DSA", "<b>A2Z Arrays, Medium:</b> Sort an Array of 0s, 1s and 2s"),
  ("LLD", "<b>Chain of Responsibility.</b> A request passes along a chain of handlers until one handles it.<br/>Practice: a support ticket going L1 → L2 → manager, or request checks (auth → rate limit → validation).<br/>"+q("Where have you seen a chain of handlers in a web framework?")),
- ("Wallet project", "<b>Digital Wallet Platform:</b> continue together on the Wallet service (design doc first, then code). Shreyash in Python, Akanksha in Java. Note what you finished in the WhatsApp group."),
  ("SQL", "<b>Day 23: Hard patterns I.</b> Nth highest value and top-N per group.<br/>Practice: 177 Nth Highest Salary · 185 Department Top Three Salaries (redo without looking).")]),
 ("Day 5", "Fri, Dec 25", "Holiday · buffer day", [
- ("Recall", rc("OOP: composition vs inheritance (has-a vs is-a) + class relationships and UML (association, aggregation, composition)","Day 16: retries, DLQ, poison messages","Day 16: indexes")),
+ ("Recall", rc("OOP: composition vs inheritance (has-a vs is-a) + class relationships and UML (association, aggregation, composition)","Day 8: offsets and commits","Day 7: subqueries")),
  ("DSA", "<b>A2Z Arrays, Medium:</b> Majority Element (more than n/2 times)"),
  ("LLD", "<b>Iterator.</b> Walking through a collection without knowing how it is stored inside.<br/>Practice: an iterator over a playlist, or Python generators / Java Iterable.<br/>"+q("How does a for-each loop work under the hood?")),
- ("Wallet project", "<b>Digital Wallet Platform:</b> continue together on the Wallet service (design doc first, then code). Shreyash in Python, Akanksha in Java. Note what you finished in the WhatsApp group."),
  ("SQL", "<b>Day 24: SQL vs NoSQL, partitioning and sharding.</b> When each fits, and how big tables are split.<br/>"+q("When would you pick MongoDB or Cassandra over PostgreSQL?")),
  ("Revision", "<b>Only if time allows (20 min):</b> redo any array problem from this week you couldn't write without help.")]),
 ]
@@ -51,17 +47,17 @@ def card(d):
     t.setStyle(TableStyle(st)); return KeepTogether([hdr, t, Spacer(1, 9)])
 
 s = [Paragraph("Interview Prep · Week 7", title),
-     Paragraph("Dec 21 – Dec 25  ·  DSA: A2Z arrays · LLD behavioural patterns · Kafka Day 20, then the wallet project · SQL Days 20–24", sub), Spacer(1, 8),
-     box("<b>What changed this week:</b> Week 6 ran one day late, so <b>Week 7 Day 1 takes last Friday's topics</b> (Command, Kafka Day 20, SQL Day 20, Number that Appears Once). Kafka ends on Monday. <b>From Tuesday the Kafka slot goes to the Digital Wallet project</b>, which you build together (Shreyash in Python, Akanksha in Java). Language internals are on hold for now. DSA continues the A2Z array section in sheet order, one problem a day now that the Medium problems start. <b>Monday to Friday only.</b>", bg=WARM, bar=ACC), Spacer(1, 6),
+     Paragraph("Dec 21 – Dec 25  ·  DSA: A2Z arrays · LLD behavioural patterns · Kafka Day 20 (last) · SQL Days 20–24", sub), Spacer(1, 8),
+     box("<b>What changed this week:</b> Week 6 ran one day late, so <b>Week 7 Day 1 takes last Friday's topics</b> (Command, Kafka Day 20, SQL Day 20, Number that Appears Once). Kafka ends on Monday. <b>From Tuesday there is no Kafka slot</b>: Kafka is finished and language internals are on hold. <b>Recall look-back restarts</b>: LLD from OOP basics, Kafka from Day 5, SQL from Day 4. DSA continues the A2Z array section in sheet order, one problem a day now that the Medium problems start. <b>Monday to Friday only.</b>", bg=WARM, bar=ACC), Spacer(1, 6),
      box("<b>Backlog from last week:</b> <b>Akanksha</b> still has Day 19 (Observer · Kafka 19 Outbox and CDC · SQL 19 Locks and deadlocks · DSA Missing Number + Max Consecutive Ones). Fit it into Friday's buffer, or spread one block over the week's evenings. <b>Shreyash</b>: SQL Day 19, if it is still open.", bg=LIGHT, bar=NAVY), Spacer(1, 6),
      table([["Block", "Time"],
-            ["Recall: quick look back at one older LLD, Kafka and SQL topic, in order. <b>LLD look-back restarts from the basics: OOP this week, then SOLID, DRY/KISS and the patterns</b>", "10 min"],
+            ["Recall: quick look back at one older LLD, Kafka and SQL topic, in order. <b>restarts from the basics: LLD from OOP, Kafka from Day 5, SQL from Day 4</b>", "10 min"],
             ["DSA: A2Z array problems in sheet order. <b>2 problems if both videos are short</b> (together about 30 min or less), <b>otherwise 1</b>", "45 min"],
             ["LLD topic", "25 min"],
-            ["Kafka Day 20 (Mon), then the <b>Digital Wallet project</b> (Tue–Fri): Wallet service design and code", "30 min or more"],
+            ["Kafka Day 20 (Monday only)", "30 min"],
             ["SQL: 1 concept + 1 problem", "10 min"]], [W-35*mm, 35*mm]), Spacer(1, 4),
-     Paragraph("<i>About 2 hrs a day. Friday is Christmas: if you are off, use the extra time for the backlog.</i>", small), Spacer(1, 6),
-     box("<b>This week's focus:</b> finish Kafka with a mock interview; behavioural patterns (Command, State, Template Method, Chain of Responsibility, Iterator); the Wallet service of the Digital Wallet project; SQL moves to design questions (normalization, locking styles, hard query patterns, SQL vs NoSQL).", bg=LIGHT, bar=NAVY), Spacer(1, 10)]
+     Paragraph("<i>About 1.5 hrs a day from Tuesday (2 hrs on Monday). Friday is Christmas: if you are off, use the extra time for the backlog.</i>", small), Spacer(1, 6),
+     box("<b>This week's focus:</b> finish Kafka with a mock interview; behavioural patterns (Command, State, Template Method, Chain of Responsibility, Iterator); SQL moves to design questions (normalization, locking styles, hard query patterns, SQL vs NoSQL).", bg=LIGHT, bar=NAVY), Spacer(1, 10)]
 for d in days: s.append(card(d))
 
 def wkcard(head, rows):
