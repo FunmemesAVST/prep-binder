@@ -106,3 +106,4 @@ Paste this whole file into a new chat (or say "read HANDOFF.md from my repo") so
 - Plan PDF: `tools/week7.py` → `pdfs/Interview_Prep_Week7_Dec21-25.pdf`.
 
 - **Dec 21:** Week 7 Day 1 notes done: LLD Command (`tools/lld20.py`, story format), Kafka 20 system design + mock (`tools/kd20.py`, last Kafka day), SQL 20 mixed practice with hints for LC 184/197/1907 (`tools/sql20.py`). Next: Day 2 (Tue Dec 22) State · internals day 1 (Python: CPython memory/refcount/GC; Java: JVM memory) · SQL 21 normalization.
+- **Dec 22 change (Shreyash + Akanksha agreed):** language internals are **on hold**. From Week 7 Day 2 the former Kafka 30-min slot is **Digital Wallet project time** (Wallet service first: design doc, then code; Shreyash in Python, Akanksha in Java). LLD, DSA, SQL and the 10-min recall continue as usual. Don't make internals notes until they ask again.
