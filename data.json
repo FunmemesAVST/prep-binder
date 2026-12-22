@@ -1172,6 +1172,18 @@
    ],
    "links": [],
    "pdf": "pdfs/SQL_Day20_Mixed_Interview_Practice.pdf"
+  },
+  {
+   "track": "SQL",
+   "day": 21,
+   "title": "Normalization (1NF to BCNF)",
+   "date": "2026-12-22",
+   "points": [
+    "Anomalies, functional dependency, 1NF → 3NF on one table, BCNF, when to denormalize",
+    "Practice: normalize an enrolments table (answer in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/SQL_Day21_Normalization.pdf"
   }
  ]
 }
