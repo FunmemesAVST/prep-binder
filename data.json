@@ -1184,6 +1184,32 @@
    ],
    "links": [],
    "pdf": "pdfs/SQL_Day21_Normalization.pdf"
+  },
+  {
+   "track": "LLD",
+   "day": 22,
+   "title": "Template Method pattern",
+   "when": "Week 7, Wed Dec 23",
+   "date": "2026-12-23",
+   "points": [
+    "Base class fixes the order of steps; subclasses fill in only the step that differs (file importers: CSV, JSON, Excel)",
+    "Hooks, Hollywood principle, Template Method vs Strategy",
+    "Practice: a report generator for PDF and CSV (solution in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/LLD_Day22_Template_Method.pdf"
+  },
+  {
+   "track": "SQL",
+   "day": 22,
+   "title": "Optimistic vs pessimistic locking",
+   "date": "2026-12-23",
+   "points": [
+    "Lost update problem, atomic UPDATE, SELECT … FOR UPDATE (NOWAIT, SKIP LOCKED), version columns, @Version / version_id_col",
+    "Practice: book the last seat three ways (answer in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/SQL_Day22_Optimistic_vs_Pessimistic_Locking.pdf"
   }
  ]
 }
