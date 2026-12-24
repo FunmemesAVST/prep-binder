@@ -1210,6 +1210,33 @@
    ],
    "links": [],
    "pdf": "pdfs/SQL_Day22_Optimistic_vs_Pessimistic_Locking.pdf"
+  },
+  {
+   "track": "LLD",
+   "day": 23,
+   "title": "Chain of Responsibility pattern",
+   "when": "Week 7, Thu Dec 24",
+   "date": "2026-12-24",
+   "points": [
+    "One handler per check (auth → rate limit → validation); each handles the request or passes it on",
+    "Two styles (stop at first match vs pipeline); Spring Security filter chain, servlet filters, FastAPI middleware",
+    "Practice: support ticket escalation L1 → L2 → manager (solution in the notes)"
+   ],
+   "links": [],
+   "pdf": "pdfs/LLD_Day23_Chain_of_Responsibility.pdf"
+  },
+  {
+   "track": "SQL",
+   "day": 23,
+   "title": "Hard patterns I: Nth highest and top-N per group",
+   "date": "2026-12-24",
+   "points": [
+    "ROW_NUMBER vs RANK vs DENSE_RANK and ties",
+    "LeetCode 177 Nth Highest Salary (3 ways) and 185 Department Top Three Salaries",
+    "One template for many questions; practice: top 2 orders and latest order per customer"
+   ],
+   "links": [],
+   "pdf": "pdfs/SQL_Day23_Hard_Patterns_Nth_Highest_Top_N.pdf"
   }
  ]
 }
